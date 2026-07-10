@@ -1,0 +1,28 @@
+# Datasets
+datasets/
+
+# Virtual environments
+venv/
+env/
+__pycache__/
+
+# Model weights
+*.pt
+*.onnx
+*.h5
+*.pth
+*.weights
+
+# Videos / large media
+*.webm
+*.mp4
+*.avi
+*.zip
+
+# Logs and databases
+*.log
+*.db
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
